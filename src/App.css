@@ -1,38 +1,87 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+body {
+  margin: 0;
+  font-family: "Red Rose", serif;
+  background-image: url(abc829072d1f02f6af1d854af1ceaf4b.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.box {
+  width: 100%;
+  max-width: 350px;
+  padding: 25px 20px;
+  text-align: center;
+  background-color: #65b2e8;
+  color: black;
+  border-radius: 15px;
+  opacity: 0.6;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.inputdata {
+  margin-bottom: 20px;
+}
+
+.inputfield {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.inputfield:focus {
+  outline: none;
+  border: 1px solid #fff;
+}
+
+.location {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.temp {
+  font-size: 45px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.tempmin-max {
+  font-size: 16px;
+  margin-top: 5px;
+  opacity: 0.9;
+}
+
+.weather-icon {
+  font-size: 60px;
+  margin: 15px 0;
+}
+
+@media (max-width: 400px) {
+  .box {
+    padding: 7px 7px;
+    margin: 10px 16px 1px 1px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .temp {
+    font-size: 34px;
+  }
+
+  .location {
+    font-size: 20px;
+  }
+
+  .weather-icon {
+    font-size: 50px;
   }
 }
